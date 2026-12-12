@@ -22,7 +22,7 @@ developed as a collaborative Software Engineering project.
 
 ## Version
 
-v1.0.0
+v1.0.1
 
 ## Team
 
