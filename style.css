@@ -43,3 +43,25 @@ footer {
     background-color: #203d2a;
     color: white;
 }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #203d2a;
+    color: white;
+}
+
+.winner {
+    font-weight: bold;
+    color: #203d2a;
+}
